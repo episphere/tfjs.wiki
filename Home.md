@@ -1,0 +1,1 @@
+NN simplifications for mortals
