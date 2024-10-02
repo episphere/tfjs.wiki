@@ -1,8 +1,6 @@
 # NN simplifications for mere mortals
 
-PrafulB (Praful Bhawsar)
-
-Added basic documentation at: https://episphere.github.io/tfjs/out
+PrafulB (Praful Bhawsar), added basic documentation at: https://episphere.github.io/tfjs/out
 
 More detailed descriptions of the parameters at: https://episphere.github.io/tfjs/out/TFJSModel.html
 
